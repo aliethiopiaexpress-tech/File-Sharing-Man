@@ -28,7 +28,7 @@ class Bot(Client):
             api_id=APP_ID,
             plugins={"root": "plugins"},
             workers=TG_BOT_WORKERS,
-            bot_token=TG_BOT_TOKEN,
+            bot_token=9264557363:AAFs404U3AJkvjPaLFNo0UqO1NGMqvDOAvQ,
         )
         self.LOGGER = LOGGER
 
